@@ -89,5 +89,13 @@ Never retry a paid call in a loop. One retry after a 502 is reasonable; after th
 
 Check the balance from code: `GET /v1/keys/balance` with the key.
 
+## Areas
+
+Load the matching skill before working in an area: `glianaai-media` (images, video, speech,
+music, transcripts), `glianaai-chat` (LLMs, embeddings, Claude Code/Codex on a key),
+`glianaai-web` (scraping, search, citations, SEC filings), `glianaai-indonesia` (Indonesian
+lookups, ID OCR, KYC), `glianaai-crypto` (tokens, DeFi, swaps), `glianaai-security` (Drakmoat:
+code checks, site checks, deep scans and fixes), `glianaai-provider` (selling inference).
+
 More: [references/api.md](references/api.md) · docs https://ai.glianalabs.com/docs ·
 machine-readable https://api.glianalabs.com/openapi.json
