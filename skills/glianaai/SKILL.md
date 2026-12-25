@@ -6,7 +6,7 @@ license: MIT
 
 # GlianaAI
 
-One HTTP API for 150+ generative models and 70+ utility tools, paid per call. No subscription:
+One HTTP API for generative models and utility tools, paid per call. No subscription:
 each call is priced up front and taken from a prepaid balance (an API key) or paid from a crypto
 wallet. Discovery and pricing are free; running something costs money, so quote first.
 
@@ -95,7 +95,7 @@ Load the matching skill before working in an area: `glianaai-media` (images, vid
 music, transcripts), `glianaai-chat` (LLMs, embeddings, Claude Code/Codex on a key),
 `glianaai-web` (scraping, search, citations, SEC filings), `glianaai-indonesia` (Indonesian
 lookups, ID OCR, KYC), `glianaai-crypto` (tokens, DeFi, swaps), `glianaai-security` (Drakmoat:
-code checks, site checks, deep scans and fixes), `glianaai-provider` (selling inference).
+code checks, site checks, deep scans, fixes and a daily Watch), `glianaai-provider` (selling inference).
 
 More: [references/api.md](references/api.md) · docs https://ai.glianalabs.com/docs ·
 machine-readable https://api.glianalabs.com/openapi.json
